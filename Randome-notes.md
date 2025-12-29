@@ -1,13 +1,19 @@
-# Perform an extensive scan of the target network and identify FQDN of the Domain Controller
+### Perform an extensive scan of the target network and identify FQDN of the Domain Controller
 nmap --script smb-os-discovery 192.168.10.10
 Then check:
-
 makefile
-Copy code
-FQDN:
+Copy code- FQDN
+🧠 IMPORTANT CONCEPT: MERCURY SERVICES</h1>
+Mercury/32 is a Windows mail server.
+It runs multiple services, such as:
 
-
-
+Service | Port
+-- | --
+Mercury SMTP | 25
+Mercury POP3 | 110
+Mercury IMAP | 143
+Mercury HTTP | 80
+Mercury Finger | 79
 
 ## ## Share file from Linux → Windows using SMB
 
@@ -45,3 +51,5 @@ sudo systemctl restart smbd
 
 ## ### Then on Windows:
 \\<Linux-IP>\pmlshare
+
+
