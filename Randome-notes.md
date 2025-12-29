@@ -1,3 +1,14 @@
+# Perform an extensive scan of the target network and identify FQDN of the Domain Controller
+nmap --script smb-os-discovery 192.168.10.10
+Then check:
+
+makefile
+Copy code
+FQDN:
+
+
+
+
 ## ## Share file from Linux → Windows using SMB
 
 Quick One-Line SMB Server (FAST LAB METHOD)
